@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kebijakan Privasi — Fosnika</title>
+  <meta name="description" content="Kebijakan Privasi aplikasi Fosnika (id.buaja.fosnika) — aplikasi pengingat pemupukan dan pencatatan biaya lahan berbasis offline-first." />
+  <style>
+    :root {
+      --primary: #013626;
+      --primary-container: #1E4D3B;
+      --on-primary: #FFFFFF;
+      --accent: #904D00;
+      --success-container: #C9FCE3;
+      --on-success-container: #013626;
+      --warning-container: #FFEDE3;
+      --on-warning-container: #4D2600;
+      --bg: #F9FAF6;
+      --surface: #FFFFFF;
+      --surface-low: #F3F4F1;
+      --text: #1A1C1A;
+      --text-muted: #414944;
+      --border: #C0C9C2;
+      --radius: 12px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --primary: #A0D1B9;
+        --primary-container: #1E4D3B;
+        --on-primary: #033827;
+        --accent: #FFB77D;
+        --success-container: #1E4D3B;
+        --on-success-container: #C9FCE3;
+        --warning-container: #4D2600;
+        --on-warning-container: #FFEDE3;
+        --bg: #111412;
+        --surface: #1A1C1A;
+        --surface-low: #1E201E;
+        --text: #E2E3E0;
+        --text-muted: #C0C9C2;
+        --border: #414944;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--success-container);
+      color: var(--on-success-container);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.25;
+      color: var(--primary);
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--text-muted);
+      font-size: 15px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    .highlight {
+      background: var(--surface-low);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--primary);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    .highlight strong {
+      color: var(--primary);
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.35;
+      color: var(--primary);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child,
+    ul:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .notice {
+      background: var(--warning-container);
+      color: var(--on-warning-container);
+      border-radius: 8px;
+      padding: 12px 14px;
+      font-size: 14px;
+      margin-top: 10px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--surface-low);
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 520px) {
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      header.hero,
+      section.card {
+        padding: 18px 16px;
+      }
+
+      h1 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <span class="badge">Offline-First &bull; Tanpa Akun &bull; Tanpa Iklan</span>
+      <h1>Kebijakan Privasi Fosnika</h1>
+      <p class="subtitle">
+        Kebijakan ini menjelaskan bagaimana aplikasi <strong>Fosnika</strong> menangani data Anda saat
+        menggunakan layanan pengingat pemupukan dan pencatatan biaya lahan pertanian/perkebunan.
+      </p>
+      <div class="meta">
+        <span>Aplikasi: Fosnika</span>
+        <span>Package: id.buaja.fosnika</span>
+        <span>Versi: 1.0.0</span>
+        <span>Berlaku: 30 Desember 2026</span>
+      </div>
+    </header>
+
+    <div class="highlight">
+      <strong>Ringkasan Singkat:</strong> Fosnika bekerja sepenuhnya secara <em>offline</em>.
+      Kami <strong>tidak mengumpulkan, mengirim, menjual, atau membagikan</strong> data pribadi maupun
+      catatan lahan Anda ke server kami atau pihak ketiga mana pun.
+    </div>
+
+    <section class="card">
+      <h2>1. Data yang Anda Simpan di Aplikasi</h2>
+      <p>
+        Untuk menjalankan fungsinya, Fosnika menyimpan data yang Anda masukkan sendiri secara langsung
+        di perangkat Anda menggunakan basis data lokal (SQLite/Room), meliputi:
+      </p>
+      <ul>
+        <li>Data tanaman dan blok lahan (nama tanaman, kode blok, luas lahan, dan keterangan lokasi).</li>
+        <li>Riwayat pemupukan (tanggal, cara aplikasi, nama pupuk, takaran/dosis, dan biaya).</li>
+        <li>Jadwal pemupukan mendatang, estimasi biaya, dan pengingat dalam aplikasi.</li>
+        <li>Preferensi aplikasi (pilihan tema, jam pengingat default, satuan takaran/luas, serta opsi kustom formulir).</li>
+      </ul>
+      <p>
+        Fosnika <strong>tidak</strong> meminta pembuatan akun, login, email, nomor telepon, alamat rumah,
+        foto, lokasi GPS, maupun informasi pembayaran.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Penyimpanan Lokal &amp; Tidak Ada Pengiriman Data</h2>
+      <p>
+        Seluruh data disimpan di ruang penyimpanan privat aplikasi pada perangkat Anda. Pada versi
+        <code>1.0.0</code>:
+      </p>
+      <ul>
+        <li>Tidak ada server backend atau sinkronisasi cloud.</li>
+        <li>Tidak ada layanan analitik, pelacak perilaku (<em>tracking</em>), maupun SDK iklan pihak ketiga.</li>
+        <li>Aplikasi tidak memerlukan koneksi internet untuk berfungsi.</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>3. Izin Perangkat (Permissions)</h2>
+      <p>
+        Pada versi <code>1.0.0</code> (Android), Fosnika <strong>tidak meminta izin sensitif maupun izin berbahaya</strong>
+        (seperti akses internet, lokasi, kamera, kontak, mikrofon, atau penyimpanan eksternal).
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>4. Pencadangan Sistem Operasi (Auto Backup)</h2>
+      <p>
+        Pada perangkat Android, fitur pencadangan otomatis sistem operasi (<em>Android Auto Backup</em>)
+        dapat aktif sesuai pengaturan perangkat dan akun Google pribadi Anda. Jika aktif, cadangan data
+        aplikasi dikelola langsung oleh sistem operasi/Google Anda, dan pengembang Fosnika tidak memiliki
+        akses ke file cadangan tersebut.
+      </p>
+      <p>
+        Anda dapat mengatur atau menonaktifkan pencadangan aplikasi melalui pengaturan sistem pada perangkat Anda.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Berbagi Data dengan Pihak Ketiga</h2>
+      <p>
+        Kami tidak membagikan, menyewakan, atau menjual informasi apa pun kepada pihak ketiga karena
+        Fosnika tidak mengumpulkan atau menerima data pengguna dari perangkat Anda.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Keamanan &amp; Penghapusan Data</h2>
+      <p>
+        Data Anda dilindungi oleh mekanisme isolasi penyimpanan (<em>app sandbox</em>) bawaan sistem
+        operasi Android/iOS. Anda memegang kendali penuh atas data Anda dan dapat menghapusnya kapan saja dengan:
+      </p>
+      <ul>
+        <li>Menghapus catatan/opsi terkait langsung dari dalam aplikasi (jika tersedia).</li>
+        <li>Memilih <strong>Hapus Data / Clear Storage</strong> pada pengaturan aplikasi di perangkat Anda.</li>
+        <li>Menghapus instalasi (<em>uninstall</em>) aplikasi Fosnika dari perangkat Anda.</li>
+      </ul>
+      <div class="notice">
+        Karena seluruh data disimpan secara lokal di perangkat pada versi <code>1.0.0</code>, menghapus
+        data aplikasi atau meng-uninstall aplikasi akan menghapus catatan secara permanen jika Anda tidak
+        memiliki cadangan sistem operasi.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>7. Privasi Anak-Anak</h2>
+      <p>
+        Fosnika tidak ditujukan untuk mengumpulkan data pribadi dari anak-anak di bawah usia 13 tahun,
+        dan tidak mengumpulkan data pribadi dari pengguna mana pun.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>8. Perubahan Kebijakan Privasi</h2>
+      <p>
+        Kami dapat memperbarui Kebijakan Privasi ini dari waktu ke waktu, misalnya saat menambahkan
+        fitur baru di versi mendatang (seperti pencadangan/ekspor manual, notifikasi sistem OS, atau
+        sinkronisasi cloud). Setiap perubahan akan ditampilkan di halaman ini beserta tanggal berlaku terbaru.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>9. Hubungi Kami</h2>
+      <p>
+        Jika Anda memiliki pertanyaan mengenai Kebijakan Privasi ini atau penggunaan aplikasi Fosnika,
+        silakan hubungi pengembang melalui:
+      </p>
+      <ul>
+        <li><strong>Pengembang:</strong> [NAMA DEVELOPER / ORGANISASI]</li>
+        <li><strong>Email:</strong> <a href="mailto:email@domain-anda.com">email@domain-anda.com</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      &copy; 2026 Fosnika. Terakhir diperbarui: 30 Desember 2026.
+    </footer>
+  </main>
+</body>
+</html>
